@@ -452,6 +452,8 @@ const en = {
     corporate: 'Corporate site',
     southAmerica: 'South America',
     rights: 'All rights reserved.',
+    builtBy: 'Developed by',
+    builtByUrl: 'https://www.devleck.com/en',
     top: 'Back to top',
     motion: 'Animations',
     motionOn: 'on',

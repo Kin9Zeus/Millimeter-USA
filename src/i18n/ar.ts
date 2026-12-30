@@ -454,6 +454,8 @@ const ar: Dict = {
     corporate: 'الموقع المؤسسي',
     southAmerica: 'أمريكا الجنوبية',
     rights: 'جميع الحقوق محفوظة.',
+    builtBy: 'تطوير',
+    builtByUrl: 'https://www.devleck.com/en',
     top: 'العودة إلى الأعلى',
     motion: 'الحركة',
     motionOn: 'مفعّلة',

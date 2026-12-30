@@ -61,6 +61,7 @@ const year = new Date().getFullYear();
       <button type="button" class="ftr__motion" data-motion-toggle data-on={d.footer.motionOn} data-off={d.footer.motionOff} title={d.footer.motionHint} hidden>
         {d.footer.motion}: <span data-motion-state></span>
       </button>
+      <span data-devleck="huella" data-devleck-v="2">{d.footer.builtBy} <a class="devleck-firma" href={d.footer.builtByUrl} target="_blank" rel="noopener nofollow">Devleck</a></span>
     </div>
   </div>
 </footer>

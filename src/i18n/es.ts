@@ -452,6 +452,8 @@ const es: Dict = {
     corporate: 'Web corporativa',
     southAmerica: 'Sur América',
     rights: 'Todos los derechos reservados.',
+    builtBy: 'Desarrollado por',
+    builtByUrl: 'https://www.devleck.com/es',
     top: 'Volver arriba',
     motion: 'Animaciones',
     motionOn: 'activadas',
